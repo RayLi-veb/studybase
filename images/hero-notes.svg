@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 320" width="480" height="320" role="img" aria-label="Ілюстрація бази знань та шпаргалок StudyBase">
+  <rect width="480" height="320" rx="16" fill="#EFF6FF"/>
+  <rect x="36" y="36" width="260" height="248" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+  <rect x="56" y="58" width="120" height="14" rx="4" fill="#1E293B"/>
+  <rect x="56" y="84" width="210" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="56" y="102" width="180" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="56" y="128" width="220" height="72" rx="8" fill="#0F172A"/>
+  <rect x="72" y="144" width="90" height="8" rx="4" fill="#10B981"/>
+  <rect x="72" y="162" width="150" height="8" rx="4" fill="#60A5FA"/>
+  <rect x="72" y="180" width="120" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="56" y="218" width="96" height="28" rx="6" fill="#2563EB"/>
+  <rect x="164" y="218" width="96" height="28" rx="6" fill="#ECFDF5" stroke="#10B981" stroke-width="1.5"/>
+  <rect x="320" y="60" width="124" height="96" rx="12" fill="#FFFFFF" stroke="#2563EB" stroke-width="2"/>
+  <circle cx="348" cy="90" r="12" fill="#10B981"/>
+  <rect x="368" y="84" width="56" height="10" rx="4" fill="#1E293B"/>
+  <rect x="336" y="116" width="92" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="336" y="132" width="70" height="8" rx="4" fill="#CBD5E1"/>
+  <rect x="320" y="176" width="124" height="96" rx="12" fill="#1E293B"/>
+  <rect x="336" y="198" width="64" height="10" rx="4" fill="#10B981"/>
+  <rect x="336" y="220" width="92" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="336" y="238" width="76" height="8" rx="4" fill="#64748B"/>
+</svg>

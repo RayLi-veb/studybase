@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="StudyBase — структурована база знань та шпаргалок для студентів-початківців.">
+  <title>Головна — StudyBase</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="images/logo.webp" alt="Логотип бази знань StudyBase" width="160" height="90">
+      </a>
+      <nav aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link active" href="index.html">Головна</a></li>
+          <li><a class="nav-link" href="topics.html">Каталог тем</a></li>
+          <li><a class="nav-link" href="cheatsheets.html">Шпаргалки</a></li>
+          <li><a class="nav-link" href="about.html">Про проєкт</a></li>
+          <li><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <span class="badge">Для студентів 1–2 курсів та початківців</span>
+        <h1>База знань і шпаргалок StudyBase</h1>
+        <p>Лаконічні конспекти, перевірені формули, синтаксис мов програмування та готові картки-підказки для швидкої підготовки до лабораторних робіт і сесій.</p>
+        <form class="search-form" action="topics.html" method="get">
+          <label class="form-label" for="home-search" hidden>Пошук за темою</label>
+          <input class="search-input" id="home-search" name="q" type="search" placeholder="Наприклад: SQL JOIN, списки Python, інтеграли...">
+          <button class="btn btn-primary" type="submit">Знайти</button>
+        </form>
+      </div>
+      <div>
+        <img src="images/hero-notes.svg" alt="Ілюстрація структурованої картки знань із кодом та нотатками" width="480" height="320">
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Основні напрями бази знань</h2>
+      <div class="card-grid">
+        <article class="card">
+          <h3>Програмування</h3>
+          <p>Базовий синтаксис Python, C++ та JavaScript із прикладами типових задач.</p>
+          <ul>
+            <li>Умови, цикли та функції</li>
+            <li>Робота з масивами та файлами</li>
+            <li>Основи ООП</li>
+          </ul>
+          <a href="cheatsheets.html#python">Перейти до шпаргалок &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Бази даних і SQL</h3>
+          <p>Швидкий довідник запитів SELECT, JOIN, агрегатних функцій та проєктування схем.</p>
+          <ul>
+            <li>DDL та DML команди</li>
+            <li>Типи зв’язків і нормалізація</li>
+            <li>Групування GROUP BY / HAVING</li>
+          </ul>
+          <a href="cheatsheets.html#sql">Перейти до шпаргалок &rarr;</a>
+        </article>
+
+        <article class="card">
+          <h3>Веб-розробка</h3>
+          <p>Семантичні теги HTML5, властивості CSS Flexbox/Grid та основи DOM у JavaScript.</p>
+          <ul>
+            <li>Структура HTML-документа</li>
+            <li>Адаптивні медіа-запити</li>
+            <li>Форми та доступність</li>
+          </ul>
+          <a href="cheatsheets.html#html">Перейти до шпаргалок &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-block">
+      <h2>Як користуватися платформою</h2>
+      <div class="card">
+        <ol class="content-list">
+          <li>Оберіть потрібну дисципліну в <a href="topics.html">каталозі тем</a> або скористайтеся пошуком.</li>
+          <li>Відкрийте стислу картку в розділі <a href="cheatsheets.html">«Шпаргалки»</a> та скопіюйте потрібний шаблон коду в один клік.</li>
+          <li>Не знайшли потрібної теми? Залиште запит через форму на сторінці <a href="contacts.html">«Контакти»</a>.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 StudyBase — База знань та шпаргалок для студентів-початківців.</p>
+      <p><a href="about.html">Про проєкт</a> | <a href="contacts.html">Запропонувати шпаргалку</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

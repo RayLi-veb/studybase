@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Каталог навчальних тем і дисциплін бази знань StudyBase.">
+  <title>Каталог тем — StudyBase</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-link" href="index.html">
+        <img class="brand-logo" src="images/logo.webp" alt="Логотип бази знань StudyBase" width="160" height="90">
+      </a>
+      <nav aria-label="Головна навігація">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="index.html">Головна</a></li>
+          <li><a class="nav-link active" href="topics.html">Каталог тем</a></li>
+          <li><a class="nav-link" href="cheatsheets.html">Шпаргалки</a></li>
+          <li><a class="nav-link" href="about.html">Про проєкт</a></li>
+          <li><a class="nav-link" href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section-block">
+      <h1>Каталог навчальних тем</h1>
+      <p>Систематизований перелік предметів та базових модулів, розрахований на студентів початкових курсів.</p>
+      <form class="search-form" action="topics.html" method="get">
+        <label class="form-label" for="topic-filter" hidden>Фільтрувати теми</label>
+        <input class="search-input" id="topic-filter" type="search" placeholder="Фільтрувати теми за назвою або ключовим словом...">
+      </form>
+    </section>
+
+    <section class="section-block">
+      <h2>Доступні дисципліни</h2>
+      <div class="card-grid">
+        <article class="card" data-topic-card>
+          <h3>Основи програмування (Python, C++)</h3>
+          <p>Змінні, типи даних, розгалуження, цикли, рекурсія, базові алгоритми сортування та пошуку.</p>
+          <ul>
+            <li>Складність алгоритмів (Big O)</li>
+            <li>Списки, словники та множини</li>
+            <li>Робота з винятками</li>
+          </ul>
+          <a href="cheatsheets.html#python">Відкрити шпаргалку</a>
+        </article>
+
+        <article class="card" data-topic-card>
+          <h3>Реляційні бази даних (SQL)</h3>
+          <p>Створення таблиць, первинні та зовнішні ключі, вибірка даних, об’єднання таблиць.</p>
+          <ul>
+            <li>INNER, LEFT та RIGHT JOIN</li>
+            <li>Агрегатні функції COUNT, SUM, AVG</li>
+            <li>Підзапити та представлення (VIEW)</li>
+          </ul>
+          <a href="cheatsheets.html#sql">Відкрити шпаргалку</a>
+        </article>
+
+        <article class="card" data-topic-card>
+          <h3>Веб-технології (HTML5, CSS3)</h3>
+          <p>Семантична розмітка, блокова модель, Flexbox, CSS Grid, адаптивна верстка під мобільні пристрої.</p>
+          <ul>
+            <li>Семантичні теги сторінки</li>
+            <li>Атрибути доступності alt та aria</li>
+            <li>Валідація форм HTML5</li>
+          </ul>
+          <a href="cheatsheets.html#html">Відкрити шпаргалку</a>
+        </article>
+
+        <article class="card" data-topic-card>
+          <h3>Система контролю версій Git</h3>
+          <p>Базові команди для роботи з локальним і віддаленим репозиторіями на GitHub та GitLab.</p>
+          <ul>
+            <li>Ініціалізація та клонування</li>
+            <li>Гілки (branch) та злиття (merge)</li>
+            <li>Вирішення конфліктів</li>
+          </ul>
+          <a href="cheatsheets.html#git">Відкрити шпаргалку</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 StudyBase — База знань та шпаргалок для студентів-початківців.</p>
+      <p><a href="about.html">Про проєкт</a> | <a href="contacts.html">Запропонувати шпаргалку</a></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
